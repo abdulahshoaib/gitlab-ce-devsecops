@@ -1,6 +1,6 @@
-# devops-stack
+# GitLab CE DevSecOps
 
-A pre-configured Docker Compose stack for running a self-hosted CI/CD pipeline with essential tools like GitLab, GitLab Runner, Prometheus, Grafana, SonarQube, Gitleaks, and PostgreSQL.
+Self-hosted CI/CD, code quality, secret scanning, and observability in one Docker Compose stack.
 
 # Table of Contents
 
